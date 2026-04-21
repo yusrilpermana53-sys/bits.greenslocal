@@ -1,0 +1,7 @@
+export default {
+  async fetch(request) {
+    const destinationURL = "https://bits-greenslocal-play108.netlify.app/";
+    const statusCode = 301;
+    return Response.redirect(destinationURL, statusCode);
+  },
+};
